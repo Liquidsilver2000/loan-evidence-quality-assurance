@@ -23,6 +23,12 @@ See [architecture.mmd](assets/diagrams/architecture.mmd). The app uses Python, p
 
 ![Application screenshot](assets/screenshots/application.png)
 
+*Overview: synthetic evidence-extraction controls, completeness KPIs, and classification results.*
+
+![Packet completeness](assets/screenshots/02_analytical_workflow.png)
+
+*Packet completeness: reviews the required-document checklist for the synthetic loan packets.*
+
 ## Repository structure
 
 `app.py` implements the user interface; `src/model.py` generates text, classifies evidence, and summarizes packets; `tests/` covers repeatability and review routing; `docs/` contains all supporting documentation.
