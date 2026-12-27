@@ -1,0 +1,7 @@
+flowchart LR
+  A[Seeded synthetic loan packets] --> B[TF-IDF word and bi-gram features]
+  B --> C[Logistic document-type classifier]
+  C --> D[Confidence-based human verification]
+  A --> E[Required-document completeness check]
+  D --> F[Evidence review and CSV export]
+  E --> F
